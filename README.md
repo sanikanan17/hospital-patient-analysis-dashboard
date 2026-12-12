@@ -109,8 +109,9 @@ By combining Python, Excel, and Power BI, the project helps transform raw health
 It also strengthened my practical understanding of data preprocessing, exploratory data analysis, and dashboard development.
 
 ---
+🌐 **Live Dashboard:** [View Customer Daily Sales Dashboard](https://sanikanan17.github.io/Hospital-Patient-Analysis/)
 
-## 👩‍💻 Author
+
 
 **Sanika Nandekar**
 
